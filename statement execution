@@ -1,0 +1,61 @@
+DAY1:
+1.Write a program to execute the statement of given input.
+
+Input Format
+input consist of string
+
+Constraints
+No Constraints
+
+Output Format
+executes the given string input
+
+Sample Input 0
+welcome to c programming language
+Sample Output 0
+welcome to c programming language
+#code:
+      str=input()
+      print(str)
+
+2.Write a program to execute the datas with the statement.
+
+Input Format
+first input corresponds to integer
+second input corresponds to float
+third input corresponds to char
+fourth input correspond to string
+fifth input correspond to String
+
+Constraints
+No Constraints
+
+Output Format
+execute the user inputs with the statemets
+
+Sample Input 0
+23
+45.56
+A
+hello
+hello world
+Sample Output 0
+Integer is 23
+Float is 45.56
+Character is A
+Strings are hello and hello world
+
+#code:
+a=int(input())
+print(f"Integer is {a}")
+b=float(input())
+print(f"Float is {b}")
+c=input()
+print(f"Character is {c}")
+d=input()
+e=input()
+print(f"Strings are {d} and {e}")
+
+
+
+
