@@ -1,0 +1,31 @@
+An employee wants to calculate their monthly and annual savings based on their income and monthly expenses. The employee receives a fixed monthly salary and spends money on rent, food, and transportation. Write a program to calculate the total monthly expenses by adding all three expenses. Subtract the total expenses from the monthly salary to find the monthly savings. Finally, calculate the annual savings assuming the monthly savings remain constant throughout the year.
+
+Input Format
+
+First line contains the monthly salary.
+Second line contains the monthly rent.
+Third line contains the food expense.
+Fourth line contains the transportation expense.
+Constraints
+
+No
+
+Output Format
+
+Display the total monthly expenses.
+Display the monthly savings.
+Display the annual savings.
+Sample Input 0
+
+35000 12500 6500 4000
+Sample Output 0
+
+Total Expenses: 23000
+Monthly Savings: 12000
+Annual Savings: 144000
+
+
+sal,rent,exp,trans=map(int,input().split())
+print(f"Total Expenses: {rent+exp+trans}")
+print(f"Monthly Savings: {sal-(rent+exp+trans)}")
+print(f"Annual Savings: {(sal-(rent+exp+trans))*12}")
