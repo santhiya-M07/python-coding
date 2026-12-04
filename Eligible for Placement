@@ -1,0 +1,49 @@
+College Management wants to separate the eligible students for their placement.so find the eligible students for the placement.
+
+Notes:-
+
+- If the students has 1 arrear and the cpga is above 70 - They are eligible for Placement.
+- If the students has 1 or 2 arrear and the cpga is above 75 -They are eligible for Placement.
+- Remaining students aren't eligible for Placement.
+Input Format
+
+input consists of one String and two integer.
+Constraints
+
+No Constraints
+
+Output Format
+
+print the statement "Eligible for Placement" or "Not Eligible for Placement".
+Sample Input 0
+
+John
+1
+76
+Sample Output 0
+
+Name of the Student:John
+John is Eligible for Placement
+Sample Input 1
+
+John
+2
+70
+Sample Output 1
+
+Name of the Student:John
+John is Not Eligible for Placement
+
+
+
+s=input()
+ar=int(input())
+c=int(input())
+print(f"Name of the Student:{s}")
+if(ar==1 and c>=70):
+    print(f"{s} is Eligible for Placement")
+elif(ar>=2 and c>=75):
+    print(f"{s} is Eligible for Placement" )
+else:
+    print(f"{s} is Not Eligible for Placement")
+    
