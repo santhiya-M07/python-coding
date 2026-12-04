@@ -1,0 +1,56 @@
+Maya wants to know how the Numbers are converted to string in the program.could you please help her to implements the program.
+
+Input Format
+
+input consists of one integer
+Constraints
+
+Given N is greater than 0 and lesser than 9
+Output Format
+
+print the number into string type.
+Sample Input 0
+
+0
+Sample Output 0
+
+Integer is 0 and String is Zero
+Sample Input 1
+
+2
+Sample Output 1
+
+Integer is 2 and String is Two
+Sample Input 2
+
+10
+Sample Output 2
+
+Invalid Input
+
+
+
+n=int(input())
+if(n==0):
+    print(f"Integer is {n} and String is Zero")
+elif(n==1):
+    print(f"Integer is {n} and String is One")
+elif(n==2):
+    print(f"Integer is {n} and String is Two")
+elif(n==3):
+    print(f"Integer is {n} and String is Three")
+elif(n==4):
+    print(f"Integer is {n} and String is Four")
+elif(n==5):
+    print(f"Integer is {n} and String is Five")
+elif(n==6):
+    print(f"Integer is {n} and String is Six")
+elif(n==7):
+    print(f"Integer is {n} and String is Seven")
+elif(n==8):
+    print(f"Integer is {n} and String is Eight")
+elif(n==9):
+    print(f"Integer is {n} and String is Nine")
+else:
+    print("Invalid Input")
+
