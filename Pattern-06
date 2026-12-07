@@ -1,0 +1,56 @@
+Write the program to execute the pattern.
+
+Input Format
+
+Input consists of Single integer.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the Pattern.
+
+Sample Input 0
+
+7
+Sample Output 0
+
+*************
+ *AAAAAAAAA*
+  *BBBBBBB*
+   *CCCCC*
+    *DDD*
+     *E*
+      *
+Sample Input 1
+
+8
+Sample Output 1
+
+***************
+ *AAAAAAAAAAA*
+  *BBBBBBBBB*
+   *CCCCCCC*
+    *DDDDD*
+     *EEE*
+      *F*
+       *
+
+
+
+
+
+
+
+
+
+
+
+
+       n = int(input())
+print("*" * (2*n-1))
+for i in range(n-2):
+    print(" " * (i+1) + "*" + chr(65+i) * (2*n-5-2*i) + "*")
+print(" " * (n-1) + "*")
