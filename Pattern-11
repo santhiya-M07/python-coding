@@ -1,0 +1,43 @@
+Write a program to execute the pattern.
+
+Input Format
+
+Input consists of one Integer.
+Constraints
+
+No Contraints
+
+Output Format
+
+Display the pattern.
+Sample Input 0
+
+1
+Sample Output 0
+
+A
+Sample Input 1
+
+3
+Sample Output 1
+
+A
+B    C
+D    E    F
+
+
+
+
+
+
+
+n = int(input())
+ch = 65
+for i in range(1, n + 1):
+    for j in range(i):
+        if(j==i-1):
+             print(chr(ch), end="")
+        else:
+             print(chr(ch),end="\t")
+        ch += 1
+    print()
