@@ -1,0 +1,79 @@
+Write a program to execute the Pattern.
+
+Input Format
+
+Input consists single Integer.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Execute the Pattern.
+
+Sample Input 0
+
+3
+Sample Output 0
+
+  *
+ * *
+*   *
+ * *
+  *
+Sample Input 1
+
+5
+Sample Output 1
+
+    *
+   * *
+  *   *
+ *     *
+*       *
+ *     *
+  *   *
+   * *
+    *
+Sample Input 2
+
+8
+Sample Output 2
+
+       *
+      * *
+     *   *
+    *     *
+   *       *
+  *         *
+ *           *
+*             *
+ *           *
+  *         *
+   *       *
+    *     *
+     *   *
+      * *
+       *
+
+
+
+
+
+
+
+
+n = int(input())
+for i in range(n):
+    print(" " * (n-i-1), end="")
+    print("*", end="")
+    if i > 0:
+        print(" " * (2*i-1) + "*", end="")
+    print()
+for i in range(n-2, -1, -1):
+    print(" " * (n-i-1), end="")
+    print("*", end="")
+    if i > 0:
+        print(" " * (2*i-1) + "*", end="")
+    print()
