@@ -1,0 +1,40 @@
+Write a program to sort the given string.
+
+Input Format
+
+Input consists of 1 string.
+
+Constraints
+
+No Constraints
+
+Output Format
+
+Output print the ascending order of given string.
+
+Sample Input 0
+
+god
+Sample Output 0
+
+The sorted string is dgo
+
+
+
+
+
+s = input()
+l = len(s)
+
+a = list(s)
+
+for i in range(l):
+    for j in range(l - 1):
+        if a[j] > a[j + 1]:
+            temp = a[j]
+            a[j] = a[j + 1]
+            a[j + 1] = temp
+
+print("The sorted string is", end=" ")
+for i in range(l):
+    print(a[i], end="")
