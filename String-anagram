@@ -1,0 +1,40 @@
+Write a program to check whether the given strings are anagrams or not.
+
+Input Format
+
+Input consists of 2 string.
+
+Constraints
+
+No constraints
+
+Output Format
+
+Output should print "Strings are anagrams" or "Strings aren't anagrams".
+
+Sample Input 0
+
+recitals
+articles
+Sample Output 0
+
+Strings are anagrams
+Sample Input 1
+
+book
+cook
+Sample Output 1
+
+Strings aren't anagrams
+
+
+
+
+
+
+n=input()
+s=input()
+if(sorted(n)==sorted(s)):
+    print("Strings are anagrams")
+else:
+    print("Strings aren't anagrams")
